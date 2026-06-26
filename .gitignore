@@ -1,0 +1,9 @@
+# Backend ignores
+backend/venv/
+backennd/__pycache__/
+*.pyc
+
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+.DS_Store
